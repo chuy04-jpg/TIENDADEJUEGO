@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Videogame</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  
+
+  <div id="login-section" class="container">
+    <h2>Login / Registro</h2>
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Usuario" required />
+      <input type="password" id="password" placeholder="Contraseña" required />
+      <button type="submit">Iniciar Sesión / Registrar</button>
+    </form>
+    <div id="login-message"></div>
+  </div>
+
+
+  <div id="store-section" class="container" style="display:none;">
+    <header>
+      <h2>Compra Ya!!</h2>
+      <button id="logout-btn">Cerrar Sesión</button>
+      <a href="admin.html" style="color:#66a1ff; font-weight:bold; margin-left: 20px;">Ir a Panel Admin</a>
+    </header>
+
+    <div id="products"></div>
+
+    <h3>Carrito de Compras</h3>
+    <div id="cart"></div>
+    <div id="total"></div>
+    <button id="buy-all-btn" style="display:none;">Comprar Todo</button>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

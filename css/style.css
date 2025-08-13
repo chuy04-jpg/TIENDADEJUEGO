@@ -1,0 +1,213 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f1923;
+  color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #182c4f;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #003eaa;
+}
+
+h2, h3 {
+  text-align: center;
+  font-weight: 700;
+  color: #66a1ff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+input:focus {
+  border: 2px solid #66a1ff;
+}
+
+button {
+  padding: 12px;
+  background-color: #0070d1;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #004ea1;
+}
+
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.product {
+  background-color: #224a93;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 0 8px #003eaa;
+  transition: transform 0.2s ease;
+}
+
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product button {
+  margin-top: 10px;
+  width: 100%;
+  font-weight: 600;
+}
+
+#cart {
+  background-color: #224a93;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+  min-height: 70px;
+  box-shadow: inset 0 0 8px #003eaa;
+  font-weight: 600;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.cart-item button {
+  background-color: #ff4c4c;
+  padding: 3px 8px;
+  font-size: 14px;
+  border-radius: 5px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cart-item button:hover {
+  background-color: #cc0000;
+}
+
+#total {
+  margin-top: 12px;
+  font-weight: 800;
+  font-size: 20px;
+  text-align: right;
+}
+
+#buy-all-btn {
+  margin-top: 15px;
+  display: block;
+}
+
+#purchases-list {
+  background-color: #0d1b33;
+  padding: 15px;
+  border-radius: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.purchase-entry {
+  padding: 8px;
+  border-bottom: 1px solid #003eaa;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #101d35;
+  padding: 15px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #003eaa;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #66a1ff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar-logo img {
+  width: 32px;
+  height: 32px;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: #f0f0f0;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar-links li a:hover {
+  color: #66a1ff;
+}
+
+.navbar-links li button {
+  background-color: #ff4c4c;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-links li button:hover {
+  background-color: #cc0000;
+}
+
+

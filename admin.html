@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Panel de Administración - Tienda PlayStation</title>
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+      <button> <a href="/index.html"></a>Ingresar como cliente</button>
+
+  <div id="admin-login-section" class="container">
+    <h2>Login Administrador</h2>
+    <form id="admin-login-form">
+      <input type="text" id="admin-username" placeholder="Usuario" required />
+      <input type="password" id="admin-password" placeholder="Contraseña" required />
+      <button type="submit">Iniciar Sesión</button>
+    </form>
+    <div id="admin-login-message"></div>
+  </div>
+
+  <div id="admin-panel" class="container" style="display:none;">
+    <header>
+      <h2>Panel de Administración</h2>
+      <button id="admin-logout-btn">Cerrar Sesión</button>
+    </header>
+    <h3>Compras realizadas</h3>
+    <div id="purchases-list">No hay compras aún.</div>
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>
